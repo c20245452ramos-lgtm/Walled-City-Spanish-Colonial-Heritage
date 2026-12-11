@@ -31,6 +31,24 @@ Landmark and festival content is maintained in `src/data/`. Shared layouts and i
 
 The visitor form is a front-end demonstration and does not send or store submissions. It directs visitors to the Intramuros Administration's official site for current assistance.
 
+## Implementation phases
+
+### Phase 1: Setup and routing
+
+The project uses Astro, Tailwind CSS v4, and Node.js `>=22.23.4`. Shared page chrome lives in `src/layouts/` and `src/components/`; the four core routes are `/`, `/landmarks`, `/festivals`, and `/visit`. Theme colors and design tokens are defined in `src/styles/global.css`.
+
+### Phase 2: Data, components, and dark mode
+
+Landmark and festival catalogs are stored in `src/data/` and rendered with reusable cards and page sections. The theme toggle saves the visitor's light/dark preference in `localStorage`.
+
+### Phase 3: GSAP motion and quality checks
+
+`src/scripts/animations.js` adds the home-page intro, inner-page header reveal, scroll-triggered section reveals, and a scrubbed reading-progress bar. Animations respect `prefers-reduced-motion`. The header Refresh control reloads the current page.
+
+### Phase 4: Final verification and deployment
+
+Run `npm run build` to verify the static production build, then check all four routes and responsive/theme behavior locally. The Vercel deployment has not yet been configured; deployment steps are below.
+
 ## Photo credits
 
 The local `.svg` image files embed the following photographs. This keeps the project using SVG files while showing the original photos rather than vector illustrations.

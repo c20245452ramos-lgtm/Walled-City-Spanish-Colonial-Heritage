@@ -4,31 +4,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 
 const motion = gsap.matchMedia();
-const refreshButton = document.querySelector("[data-scroll-refresh]");
-
-refreshButton?.addEventListener("click", () => {
-  const scrollPosition = window.scrollY;
-  const root = document.documentElement;
-  const previousScrollBehavior = root.style.scrollBehavior;
-  root.style.scrollBehavior = "auto";
-
-  try {
-    ScrollTrigger.refresh();
-  } finally {
-    window.scrollTo(0, scrollPosition);
-    root.style.scrollBehavior = previousScrollBehavior;
-  }
-
-  // Keep ScrollTrigger's cached position in sync with the restored page scroll.
-  ScrollTrigger.update();
-  refreshButton.classList.remove("is-refreshing");
-  void refreshButton.offsetWidth;
-  refreshButton.classList.add("is-refreshing");
-});
-
-refreshButton?.addEventListener("animationend", () => {
-  refreshButton.classList.remove("is-refreshing");
-});
 
 motion.add("(prefers-reduced-motion: no-preference)", () => {
   const hero = document.querySelector("[data-home-hero]");

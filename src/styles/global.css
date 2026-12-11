@@ -241,16 +241,6 @@ img {
   height: 17px;
 }
 
-.refresh-toggle.is-refreshing svg {
-  animation: refresh-spin 550ms ease;
-}
-
-@keyframes refresh-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 .theme-toggle {
   position: relative;
   width: 42px;
