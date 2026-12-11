@@ -3,6 +3,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHeader from "../components/PageHeader.astro";
 import Section from "../components/Section.astro";
 import ContactForm from "../components/ContactForm.astro";
+import { landmarks } from "../data/landmarks.js";
+
+const casaManila = landmarks[2];
 ---
 
 <BaseLayout
@@ -13,8 +16,10 @@ import ContactForm from "../components/ContactForm.astro";
     eyebrow="Visitor guide"
     title="Make room for discovery."
     description="A few practical details can make a day inside the walls more comfortable, respectful, and rewarding."
-    image="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2400&q=85"
-    imageAlt="Stone heritage architecture in a leafy city setting"
+    image={casaManila.image}
+    imageAlt={casaManila.imageAlt}
+    imageCredit={casaManila.imageCredit}
+    imageSource={casaManila.imageSource}
   />
   <Section eyebrow="Before you go" title="Practical visitor information">
     <div class="visit-grid">

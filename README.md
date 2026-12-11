@@ -31,6 +31,22 @@ Landmark and festival content is maintained in `src/data/`. Shared layouts and i
 
 The visitor form is a front-end demonstration and does not send or store submissions. It directs visitors to the Intramuros Administration's official site for current assistance.
 
+## Photo credits
+
+The Fort Santiago gate image was provided for this guide. Other site and event photos are from Wikimedia Commons and are credited on the photo cards.
+
+| Photo | Credit | License / source |
+| --- | --- | --- |
+| San Agustin Church | Patrick Roque | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Ph-mm-manila-intramuros-san_agustin_church_(2014).JPG) |
+| Casa Manila | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Casa_Manila,_Manila,_Filipinas,_2023-08-27,_DD_72.jpg) |
+| Baluarte de San Diego | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Baluarte_de_San_Diego,_Manila,_Filipinas,_2023-08-27,_DD_61.jpg) |
+| Manila Cathedral | Markadan | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Manila_Cathedral,_Intramuros_Manila.jpg) |
+| Puerta Real | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Puerta_Real,_Manila,_Filipinas,_2023-08-27,_DD_55.jpg) |
+| Plaza San Luis Complex | Bahnfrend | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Plaza_San_Luis_Complex,_2018_(04).jpg) |
+| Manila City Hall | Patrick Roque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:City_Hall_-_facade_(Padre_Burgos,_Manila;_01-01-2020).jpg) |
+| Intramuros Grand Marian Procession | SwarmCheng | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:The_Intramuros_Manila_Grand_Marian_Procession_11.jpg) |
+| Flores de Mayo | Judgefloro | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:08966jfFlores_de_Mayo_2017_Our_Lady_of_the_Assumption_Church,_Bulakanfvf_18.jpg) |
+
 ## Deploy to Vercel
 
 Import the repository into Vercel, keep the default Astro build command (`npm run build`) and output directory (`dist`), then deploy. No server adapter or environment variables are required for this static guide.

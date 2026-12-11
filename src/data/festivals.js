@@ -7,9 +7,11 @@ export const festivals = [
     description:
       "The city marks its founding anniversary with civic programs and cultural events. Check official calendars for the year's Intramuros schedule.",
     detail: "Manila-wide · annual",
-    image:
-      "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1400&q=85",
-    imageAlt: "A colorful public celebration illuminated after dusk",
+    image: "/images/manila-city-hall.jpg",
+    imageAlt: "Manila City Hall, the city's civic center",
+    imageCredit: "Patrick Roque · CC BY-SA 4.0",
+    imageSource:
+      "https://commons.wikimedia.org/wiki/File:City_Hall_-_facade_(Padre_Burgos,_Manila;_01-01-2020).jpg",
   },
   {
     number: "02",
@@ -19,9 +21,11 @@ export const festivals = [
     description:
       "A devotional procession brings Marian images and community traditions together in the historic core. Routes and dates are announced yearly.",
     detail: "Intramuros · seasonal",
-    image:
-      "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=85",
-    imageAlt: "A ceremonial gathering beneath a dramatic evening sky",
+    image: "/images/grand-marian-procession.jpg",
+    imageAlt: "The Intramuros Grand Marian Procession in front of Plaza de Roma",
+    imageCredit: "SwarmCheng · CC BY-SA 4.0",
+    imageSource:
+      "https://commons.wikimedia.org/wiki/File:The_Intramuros_Manila_Grand_Marian_Procession_11.jpg",
   },
   {
     number: "03",
@@ -31,9 +35,11 @@ export const festivals = [
     description:
       "Communities across Manila honor the Virgin Mary through May devotions, flowers, and local gatherings. Parish customs vary from year to year.",
     detail: "Parishes across Manila",
-    image:
-      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85",
-    imageAlt: "Fresh flowers arranged in soft natural light",
+    image: "/images/flores-de-mayo.jpg",
+    imageAlt: "A Flores de Mayo observance at Our Lady of the Assumption Church in Bulakan, Bulacan",
+    imageCredit: "Judgefloro · CC0",
+    imageSource:
+      "https://commons.wikimedia.org/wiki/File:08966jfFlores_de_Mayo_2017_Our_Lady_of_the_Assumption_Church,_Bulakanfvf_18.jpg",
   },
   {
     number: "04",
@@ -43,8 +49,10 @@ export const festivals = [
     description:
       "A major Marian feast observed at churches throughout the country, including historic parishes in and around the Walled City.",
     detail: "Churches in Intramuros",
-    image:
-      "https://images.unsplash.com/photo-1548625149-fc4a29cf7092?auto=format&fit=crop&w=1400&q=85",
-    imageAlt: "A candlelit church interior prepared for a religious observance",
+    image: "/images/manila-cathedral.jpg",
+    imageAlt: "Manila Cathedral, dedicated to the Immaculate Conception",
+    imageCredit: "Markadan · CC BY 4.0",
+    imageSource:
+      "https://commons.wikimedia.org/wiki/File:Manila_Cathedral,_Intramuros_Manila.jpg",
   },
 ];

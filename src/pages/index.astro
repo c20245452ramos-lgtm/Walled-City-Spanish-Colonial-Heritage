@@ -8,8 +8,8 @@ import { festivals } from "../data/festivals.js";
 
 const featuredLandmarks = landmarks.slice(0, 2);
 const featuredFestival = festivals[0];
-const heroImage =
-  "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=2400&q=90";
+const fortSantiago = landmarks[0];
+const overviewLandmark = landmarks[3];
 ---
 
 <BaseLayout
@@ -17,7 +17,7 @@ const heroImage =
   description="Discover the heritage landmarks, living traditions, and visitor essentials of Intramuros, Manila's historic Walled City."
 >
   <section class="home-hero" data-home-hero aria-labelledby="hero-title">
-    <img class="hero-image" src={heroImage} alt="Historic stone architecture in warm late-afternoon light" fetchpriority="high" />
+    <img class="hero-image" src={fortSantiago.image} alt={fortSantiago.imageAlt} fetchpriority="high" />
     <div class="hero-overlay" aria-hidden="true"></div>
     <div class="hero-content">
       <div class="hero-copy">
@@ -31,6 +31,7 @@ const heroImage =
       </div>
     </div>
     <div class="hero-footnote" data-hero-footnote>Heritage, faith & everyday life inside the walls</div>
+    <span class="hero-photo-credit">Photo supplied by the guide author</span>
   </section>
 
   <Section eyebrow="A city within a city" title="Where Manila keeps its memory">
@@ -41,7 +42,10 @@ const heroImage =
         <a class="button button-outline" href="/visit">Get to know the Walled City <span aria-hidden="true">→</span></a>
       </div>
       <div class="overview-visual reveal">
-        <img class="overview-photo" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=85" alt="Old stone walls and architectural details in an historic district" loading="lazy" />
+        <img class="overview-photo" src={overviewLandmark.image} alt={overviewLandmark.imageAlt} loading="lazy" />
+        <a class="photo-credit overview-credit" href={overviewLandmark.imageSource} target="_blank" rel="noreferrer">
+          Photo: {overviewLandmark.imageCredit}
+        </a>
         <div class="overview-stamp"><strong>1571</strong><span>A layered history still unfolding</span></div>
       </div>
     </div>

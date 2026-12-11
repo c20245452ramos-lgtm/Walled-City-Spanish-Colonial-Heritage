@@ -6,6 +6,9 @@ const { festival } = Astro.props;
   <div class="card-image-wrap">
     <img class="card-image" src={festival.image} alt={festival.imageAlt} loading="lazy" />
     <span class="card-number" aria-hidden="true">{festival.number}</span>
+    <a class="photo-credit" href={festival.imageSource} target="_blank" rel="noreferrer">
+      Photo: {festival.imageCredit}
+    </a>
   </div>
   <div class="card-body">
     <div class="card-meta">

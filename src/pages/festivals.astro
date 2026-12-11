@@ -4,6 +4,8 @@ import PageHeader from "../components/PageHeader.astro";
 import Section from "../components/Section.astro";
 import FestivalCard from "../components/FestivalCard.astro";
 import { festivals } from "../data/festivals.js";
+
+const grandMarian = festivals[1];
 ---
 
 <BaseLayout
@@ -14,8 +16,10 @@ import { festivals } from "../data/festivals.js";
     eyebrow="Festivals & cultural calendar"
     title="Traditions that bring us together."
     description="The Walled City is part of a city alive with devotion and celebration. These recurring observances are a starting point for planning."
-    image="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=2400&q=85"
-    imageAlt="A city celebration at dusk with lights and a gathering crowd"
+    image={grandMarian.image}
+    imageAlt={grandMarian.imageAlt}
+    imageCredit={grandMarian.imageCredit}
+    imageSource={grandMarian.imageSource}
   />
   <Section
     eyebrow="Mark the calendar"

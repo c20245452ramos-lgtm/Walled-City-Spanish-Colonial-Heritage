@@ -1,10 +1,15 @@
 ---
-const { eyebrow, title, description, image, imageAlt } = Astro.props;
+const { eyebrow, title, description, image, imageAlt, imageCredit, imageSource } = Astro.props;
 ---
 
 <section class="page-header" data-page-header aria-labelledby="page-title">
   <img class="page-header-image" src={image} alt={imageAlt} fetchpriority="high" />
   <div class="page-header-overlay" aria-hidden="true"></div>
+  {imageSource && imageCredit && (
+    <a class="photo-credit page-header-credit" href={imageSource} target="_blank" rel="noreferrer">
+      Photo: {imageCredit}
+    </a>
+  )}
   <div class="page-header-content">
     <span class="eyebrow">{eyebrow}</span>
     <h1 id="page-title">{title}</h1>

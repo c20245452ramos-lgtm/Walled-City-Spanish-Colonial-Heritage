@@ -6,6 +6,13 @@ const { landmark } = Astro.props;
   <div class="card-image-wrap">
     <img class="card-image" src={landmark.image} alt={landmark.imageAlt} loading="lazy" />
     <span class="card-number" aria-hidden="true">{landmark.number}</span>
+    {landmark.imageSource ? (
+      <a class="photo-credit" href={landmark.imageSource} target="_blank" rel="noreferrer">
+        Photo: {landmark.imageCredit}
+      </a>
+    ) : (
+      <span class="photo-credit">{landmark.imageCredit}</span>
+    )}
   </div>
   <div class="card-body">
     <div class="card-meta"><span>{landmark.category}</span></div>

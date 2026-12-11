@@ -421,6 +421,14 @@ img {
   text-transform: uppercase;
 }
 
+.hero-photo-credit {
+  position: absolute;
+  bottom: 1.9rem;
+  left: max(1.5rem, calc((100vw - 1280px) / 2));
+  color: rgba(255, 249, 238, 0.74);
+  font-size: 0.62rem;
+}
+
 .section {
   padding-block: clamp(4.5rem, 9vw, 8rem);
 }
@@ -482,6 +490,11 @@ img {
   height: 92%;
   object-fit: cover;
   filter: saturate(0.7);
+}
+
+.overview-credit {
+  bottom: 1.25rem;
+  left: 1rem;
 }
 
 .overview-stamp {
@@ -595,6 +608,34 @@ img {
   color: #fff9ef;
   font: 1rem var(--font-display);
   backdrop-filter: blur(8px);
+}
+
+.photo-credit {
+  position: absolute;
+  z-index: 1;
+  bottom: 0.85rem;
+  left: 0.85rem;
+  max-width: calc(100% - 5rem);
+  overflow: hidden;
+  background: rgba(31, 28, 24, 0.78);
+  color: #fff9ef;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.58rem;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.photo-credit:hover {
+  background: rgba(31, 28, 24, 0.94);
+  text-decoration: underline;
+}
+
+.page-header-credit {
+  right: max(1.5rem, calc((100vw - 1280px) / 2));
+  bottom: 1rem;
+  max-width: 45%;
 }
 
 .card-body {
@@ -1082,6 +1123,18 @@ img {
     bottom: 1.25rem;
     left: 1rem;
     font-size: 0.58rem;
+  }
+
+  .hero-photo-credit {
+    bottom: 2.45rem;
+    left: 1rem;
+    font-size: 0.55rem;
+  }
+
+  .page-header-credit {
+    right: 1rem;
+    bottom: 0.75rem;
+    max-width: calc(100% - 2rem);
   }
 
   .section-topline,
