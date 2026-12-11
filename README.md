@@ -1,46 +1,40 @@
-# Astro Starter Kit: Basics
+# The Walled City — Intramuros Heritage Guide
+
+A multi-page cultural heritage and visitor guide to Intramuros, Manila. Built with Astro, Tailwind CSS v4, and GSAP.
+
+## Run locally
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The local site is available at `http://localhost:4321`.
 
-## 🚀 Project Structure
+## Build
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```sh
+npm run build
+npm run preview
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+The production build is static and is written to `dist/`.
 
-## 🧞 Commands
+## Pages
 
-All commands are run from the root of the project, from a terminal:
+- `/` — destination overview and featured highlights
+- `/landmarks` — heritage site catalog
+- `/festivals` — annual observances, etiquette, and travel tips
+- `/visit` — practical visitor information and inquiry form
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Landmark and festival content is maintained in `src/data/`. Shared layouts and interface pieces are in `src/layouts/` and `src/components/`. The site includes a saved light/dark theme preference and reduced-motion-aware GSAP animations.
 
-## 👀 Want to learn more?
+The visitor form is a front-end demonstration and does not send or store submissions. It directs visitors to the Intramuros Administration's official site for current assistance.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Deploy to Vercel
+
+Import the repository into Vercel, keep the default Astro build command (`npm run build`) and output directory (`dist`), then deploy. No server adapter or environment variables are required for this static guide.
+
+## Content note
+
+Opening hours, access, event schedules, and routes can change. Confirm current details with the Intramuros Administration and individual sites before travelling.

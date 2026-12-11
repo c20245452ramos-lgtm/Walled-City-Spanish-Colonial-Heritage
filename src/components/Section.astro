@@ -1,0 +1,16 @@
+---
+const { eyebrow, title, description, className = "", headingClass = "" } = Astro.props;
+---
+
+<section class:list={["section", className]}>
+  <div class="container">
+    {(eyebrow || title || description) && (
+      <div class:list={["section-heading", headingClass]}>
+        {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+        {title && <h2>{title}</h2>}
+        {description && <p>{description}</p>}
+      </div>
+    )}
+    <slot />
+  </div>
+</section>

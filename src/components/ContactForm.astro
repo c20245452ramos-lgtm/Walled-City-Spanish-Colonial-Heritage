@@ -1,0 +1,49 @@
+<div class="contact-panel">
+  <span class="eyebrow">Visitor desk</span>
+  <h2>Send us a note</h2>
+  <p>Questions or feedback about this guide? Fill in the form. This demonstration form does not send or store submissions.</p>
+
+  <form id="visitor-form">
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="visitor-name">Your name</label>
+        <input id="visitor-name" name="name" type="text" autocomplete="name" required />
+      </div>
+      <div class="form-field">
+        <label for="visitor-email">Email address</label>
+        <input id="visitor-email" name="email" type="email" autocomplete="email" required />
+      </div>
+      <div class="form-field form-field-full">
+        <label for="visitor-topic">What is your message about?</label>
+        <select id="visitor-topic" name="topic" required>
+          <option value="" selected disabled>Choose a topic</option>
+          <option>Planning a visit</option>
+          <option>Heritage information</option>
+          <option>Festival or event</option>
+          <option>Feedback on this guide</option>
+        </select>
+      </div>
+      <div class="form-field form-field-full">
+        <label for="visitor-message">Message</label>
+        <textarea id="visitor-message" name="message" minlength="10" maxlength="1500" required></textarea>
+      </div>
+    </div>
+    <p class="form-footnote">For official schedules, access details, or current site conditions, please contact the Intramuros Administration using its official website.</p>
+    <button class="button button-primary" type="submit">Submit inquiry <span aria-hidden="true">↗</span></button>
+    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+  </form>
+</div>
+
+<script>
+  const visitorForm = document.querySelector("#visitor-form");
+  const formStatus = document.querySelector("#form-status");
+
+  visitorForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!visitorForm.reportValidity()) return;
+
+    formStatus.textContent =
+      "Thanks for preparing your inquiry. This sample site has no connected inbox yet; please use the official Intramuros website for assistance.";
+    visitorForm.reset();
+  });
+</script>

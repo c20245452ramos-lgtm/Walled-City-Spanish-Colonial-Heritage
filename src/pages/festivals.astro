@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import Section from "../components/Section.astro";
+import FestivalCard from "../components/FestivalCard.astro";
+import { festivals } from "../data/festivals.js";
+---
+
+<BaseLayout
+  title="Festivals & Cultural Calendar | The Walled City Guide"
+  description="Find Manila's cultural celebrations, faith traditions, and visitor etiquette for an informed visit to Intramuros."
+>
+  <PageHeader
+    eyebrow="Festivals & cultural calendar"
+    title="Traditions that bring us together."
+    description="The Walled City is part of a city alive with devotion and celebration. These recurring observances are a starting point for planning."
+    image="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=2400&q=85"
+    imageAlt="A city celebration at dusk with lights and a gathering crowd"
+  />
+  <Section
+    eyebrow="Mark the calendar"
+    title="Gatherings across the year"
+    description="Dates, programs, and processional routes can shift. Treat these as seasonal guideposts and verify each year's event details through official city and parish announcements."
+  >
+    <div class="festival-list">
+      {festivals.map((festival) => <FestivalCard festival={festival} />)}
+    </div>
+  </Section>
+
+  <Section className="tips-section" eyebrow="Travel with care" title="Visitor etiquette & travel tips">
+    <div class="tips-grid">
+      <article class="tip-card reveal">
+        <span class="tip-number">01</span>
+        <h3>Respect sacred spaces</h3>
+        <p>Dress modestly in churches, speak softly, and follow posted guidance. Services and prayer take precedence over sightseeing.</p>
+      </article>
+      <article class="tip-card reveal">
+        <span class="tip-number">02</span>
+        <h3>Ask before photographing</h3>
+        <p>Check for photography restrictions in museums and places of worship. Be considerate of people attending ceremonies.</p>
+      </article>
+      <article class="tip-card reveal">
+        <span class="tip-number">03</span>
+        <h3>Plan for heat & crowds</h3>
+        <p>Bring water, sun protection, and comfortable walking shoes. Arrive early for processions and follow steward instructions.</p>
+      </article>
+    </div>
+  </Section>
+</BaseLayout>

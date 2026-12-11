@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import Section from "../components/Section.astro";
+import ContactForm from "../components/ContactForm.astro";
+---
+
+<BaseLayout
+  title="Visitor Guide & Tourism Desk | The Walled City Guide"
+  description="Plan a visit to Intramuros, Manila with practical arrival advice, seasonal tips, and official information links."
+>
+  <PageHeader
+    eyebrow="Visitor guide"
+    title="Make room for discovery."
+    description="A few practical details can make a day inside the walls more comfortable, respectful, and rewarding."
+    image="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2400&q=85"
+    imageAlt="Stone heritage architecture in a leafy city setting"
+  />
+  <Section eyebrow="Before you go" title="Practical visitor information">
+    <div class="visit-grid">
+      <div class="info-stack">
+        <article class="info-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9h13v-9M9 19v-5h6v5" /></svg>
+            Getting here
+          </h3>
+          <p>Intramuros is in central Manila. LRT-1's Central Terminal station is a nearby rail stop; from there, continue on foot or by local transport. Taxis and ride-hailing services can drop visitors at designated gates. Allow extra time for Metro Manila traffic, especially from the airport.</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 7v5l3 2" /></svg>
+            When to visit
+          </h3>
+          <p>December through February is generally cooler. March to May can be very hot; June to November is the rainy season, with weather varying year to year. Mornings are usually the most comfortable for walking.</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12M8 20v-6h8v6M8 9h.01M12 9h.01M16 9h.01" /></svg>
+            Tourism information
+          </h3>
+          <p>The Intramuros Administration's public-facing office hours are generally weekdays, 8:00 am–5:00 pm, excluding holidays. Site and museum schedules differ; verify before your trip.</p>
+          <p style="margin-top: 0.65rem"><a class="text-link" href="https://intramuros.gov.ph/" target="_blank" rel="noreferrer">Intramuros Administration <span aria-hidden="true">↗</span></a></p>
+        </article>
+        <article class="info-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8m0-12.8L5.6 18.4" /></svg>
+            A few essentials
+          </h3>
+          <ul>
+            <li>Wear light clothing and comfortable shoes for uneven pavements.</li>
+            <li>Carry water and sun protection; some routes have little shade.</li>
+            <li>Keep an eye on official notices for closures and event-day access.</li>
+          </ul>
+        </article>
+      </div>
+      <ContactForm />
+    </div>
+  </Section>
+</BaseLayout>

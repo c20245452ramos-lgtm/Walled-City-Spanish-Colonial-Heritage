@@ -1,0 +1,19 @@
+---
+const { festival } = Astro.props;
+---
+
+<article class="editorial-card festival-card reveal">
+  <div class="card-image-wrap">
+    <img class="card-image" src={festival.image} alt={festival.imageAlt} loading="lazy" />
+    <span class="card-number" aria-hidden="true">{festival.number}</span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>{festival.category}</span>
+      <span class="festival-date text-burgundy">{festival.date}</span>
+    </div>
+    <h3>{festival.name}</h3>
+    <p>{festival.description}</p>
+    <div class="card-detail">{festival.detail}</div>
+  </div>
+</article>
