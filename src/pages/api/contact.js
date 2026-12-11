@@ -44,8 +44,8 @@ export async function POST({ request }) {
     !validEmail ||
     email.length > 254 ||
     !allowedTopics.has(topic) ||
-    message.length < 10 ||
-    message.length > 1500
+    !message ||
+    message.length > 10000
   ) {
     return redirectTo(request, "/error");
   }

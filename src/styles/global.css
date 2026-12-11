@@ -982,6 +982,12 @@ img {
   text-transform: uppercase;
 }
 
+.form-field-hint {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
 .form-field input,
 .form-field select,
 .form-field textarea {
