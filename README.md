@@ -18,7 +18,7 @@ npm run build
 npm run preview
 ```
 
-The production build is static and is written to `dist/`.
+The Vercel adapter prepares static pages and the contact API function in `.vercel/output/`.
 
 ## Pages
 
@@ -29,7 +29,7 @@ The production build is static and is written to `dist/`.
 
 Landmark and festival content is maintained in `src/data/`. Shared layouts and interface pieces are in `src/layouts/` and `src/components/`. The site includes a saved light/dark theme preference and reduced-motion-aware GSAP animations.
 
-The visitor form is a front-end demonstration and does not send or store submissions. It directs visitors to the Intramuros Administration's official site for current assistance.
+The visitor form sends inquiries through the Resend API endpoint at `/api/contact`. The endpoint validates submissions server-side and uses a honeypot field to filter basic bot submissions. Successful and failed submissions redirect to `/thanks` and `/error`.
 
 ## Implementation phases
 
@@ -43,11 +43,19 @@ Landmark and festival catalogs are stored in `src/data/` and rendered with reusa
 
 ### Phase 3: GSAP motion and quality checks
 
-`src/scripts/animations.js` adds the home-page intro, inner-page header reveal, scroll-triggered section reveals, and a scrubbed reading-progress bar. Animations respect `prefers-reduced-motion`. The header Refresh control reloads the current page.
+`src/scripts/animations.js` adds the home-page intro, inner-page header reveal, scroll-triggered section reveals, and a scrubbed reading-progress bar. Animations respect `prefers-reduced-motion`. The header control replays a staggered text reveal from top to bottom without reloading or scrolling the page.
 
 ### Phase 4: Final verification and deployment
 
-Run `npm run build` to verify the static production build, then check all four routes and responsive/theme behavior locally. The Vercel deployment has not yet been configured; deployment steps are below.
+Run `npm run build` to verify the production build, then check all routes and responsive/theme behavior locally. Vercel hosting and Resend delivery require the setup below; a live deployment is not configured in this repository yet.
+
+## Resend contact setup
+
+1. Create a Resend account, generate an API key, and verify the sender domain/address in the Resend dashboard.
+2. Copy `.env.example` to `.env`. Set `RESEND_API_KEY`, `CONTACT_TO_EMAIL` (the inbox that receives inquiries), and `RESEND_FROM_EMAIL` (an address on the verified domain).
+3. Keep `.env` local; it is ignored by Git. Never put the API key in client-side code or commit it.
+4. In Vercel, add the same three variables under **Project Settings → Environment Variables** for each deployment environment, then redeploy.
+5. Test the live `/visit` form and confirm delivery in the recipient inbox. The sender must be on a domain verified with Resend.
 
 ## Photo credits
 
@@ -68,7 +76,7 @@ The local `.svg` image files embed the following photographs. This keeps the pro
 
 ## Deploy to Vercel
 
-Import the repository into Vercel, keep the default Astro build command (`npm run build`) and output directory (`dist`), then deploy. No server adapter or environment variables are required for this static guide.
+Import the repository into Vercel, use the build command `npm run build`, and configure the Resend environment variables above. The Vercel adapter enables the on-demand `/api/contact` endpoint while the public content pages remain prerendered.
 
 ## Content note
 

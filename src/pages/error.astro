@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Message Not Sent | The Walled City Guide"
+  description="There was a problem sending your visitor guide inquiry."
+>
+  <section class="section">
+    <div class="container">
+      <div class="contact-panel confirmation-panel">
+        <span class="eyebrow">Visitor desk</span>
+        <h1>Your message could not be sent.</h1>
+        <p>Please check your details and try again. For official tourism assistance, contact the Intramuros Administration.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/visit">Try again</a>
+          <a class="button button-outline" href="https://intramuros.gov.ph/" target="_blank" rel="noreferrer">Official website <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,17 +1,17 @@
 <div class="contact-panel">
   <span class="eyebrow">Visitor desk</span>
   <h2>Send us a note</h2>
-  <p>Questions or feedback about this guide? Fill in the form. This demonstration form does not send or store submissions.</p>
+  <p>Questions or feedback about this guide? Send us a message using the form below.</p>
 
-  <form id="visitor-form">
+  <form id="visitor-form" action="/api/contact" method="POST">
     <div class="form-grid">
       <div class="form-field">
         <label for="visitor-name">Your name</label>
-        <input id="visitor-name" name="name" type="text" autocomplete="name" required />
+        <input id="visitor-name" name="name" type="text" autocomplete="name" maxlength="120" required />
       </div>
       <div class="form-field">
         <label for="visitor-email">Email address</label>
-        <input id="visitor-email" name="email" type="email" autocomplete="email" required />
+        <input id="visitor-email" name="email" type="email" autocomplete="email" maxlength="254" required />
       </div>
       <div class="form-field form-field-full">
         <label for="visitor-topic">What is your message about?</label>
@@ -28,22 +28,11 @@
         <textarea id="visitor-message" name="message" minlength="10" maxlength="1500" required></textarea>
       </div>
     </div>
+    <div class="honeypot" aria-hidden="true">
+      <label for="visitor-website">Leave this field empty</label>
+      <input id="visitor-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
     <p class="form-footnote">For official schedules, access details, or current site conditions, please contact the Intramuros Administration using its official website.</p>
     <button class="button button-primary" type="submit">Submit inquiry <span aria-hidden="true">↗</span></button>
-    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
   </form>
 </div>
-
-<script>
-  const visitorForm = document.querySelector("#visitor-form");
-  const formStatus = document.querySelector("#form-status");
-
-  visitorForm?.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!visitorForm.reportValidity()) return;
-
-    formStatus.textContent =
-      "Thanks for preparing your inquiry. This sample site has no connected inbox yet; please use the official Intramuros website for assistance.";
-    visitorForm.reset();
-  });
-</script>
