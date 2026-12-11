@@ -7,7 +7,7 @@ export const festivals = [
     description:
       "The city marks its founding anniversary with civic programs and cultural events. Check official calendars for the year's Intramuros schedule.",
     detail: "Manila-wide · annual",
-    image: "/images/manila-city-hall.jpg",
+    image: "/images/manila-city-hall.svg",
     imageAlt: "Manila City Hall, the city's civic center",
     imageCredit: "Patrick Roque · CC BY-SA 4.0",
     imageSource:
@@ -21,7 +21,7 @@ export const festivals = [
     description:
       "A devotional procession brings Marian images and community traditions together in the historic core. Routes and dates are announced yearly.",
     detail: "Intramuros · seasonal",
-    image: "/images/grand-marian-procession.jpg",
+    image: "/images/grand-marian-procession.svg",
     imageAlt: "The Intramuros Grand Marian Procession in front of Plaza de Roma",
     imageCredit: "SwarmCheng · CC BY-SA 4.0",
     imageSource:
@@ -35,7 +35,7 @@ export const festivals = [
     description:
       "Communities across Manila honor the Virgin Mary through May devotions, flowers, and local gatherings. Parish customs vary from year to year.",
     detail: "Parishes across Manila",
-    image: "/images/flores-de-mayo.jpg",
+    image: "/images/flores-de-mayo.svg",
     imageAlt: "A Flores de Mayo observance at Our Lady of the Assumption Church in Bulakan, Bulacan",
     imageCredit: "Judgefloro · CC0",
     imageSource:
@@ -49,7 +49,7 @@ export const festivals = [
     description:
       "A major Marian feast observed at churches throughout the country, including historic parishes in and around the Walled City.",
     detail: "Churches in Intramuros",
-    image: "/images/manila-cathedral.jpg",
+    image: "/images/manila-cathedral.svg",
     imageAlt: "Manila Cathedral, dedicated to the Immaculate Conception",
     imageCredit: "Markadan · CC BY 4.0",
     imageSource:

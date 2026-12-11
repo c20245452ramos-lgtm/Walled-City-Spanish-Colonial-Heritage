@@ -421,14 +421,6 @@ img {
   text-transform: uppercase;
 }
 
-.hero-photo-credit {
-  position: absolute;
-  bottom: 1.9rem;
-  left: max(1.5rem, calc((100vw - 1280px) / 2));
-  color: rgba(255, 249, 238, 0.74);
-  font-size: 0.62rem;
-}
-
 .section {
   padding-block: clamp(4.5rem, 9vw, 8rem);
 }
@@ -693,7 +685,7 @@ img {
   justify-content: space-between;
   gap: 2rem;
   padding: clamp(2rem, 5vw, 3.5rem);
-  background: var(--ink);
+  background: #282724;
   color: #f8efe1;
 }
 
@@ -1123,12 +1115,6 @@ img {
     bottom: 1.25rem;
     left: 1rem;
     font-size: 0.58rem;
-  }
-
-  .hero-photo-credit {
-    bottom: 2.45rem;
-    left: 1rem;
-    font-size: 0.55rem;
   }
 
   .page-header-credit {

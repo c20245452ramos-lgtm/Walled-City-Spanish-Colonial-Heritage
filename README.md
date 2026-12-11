@@ -33,10 +33,11 @@ The visitor form is a front-end demonstration and does not send or store submiss
 
 ## Photo credits
 
-The Fort Santiago gate image was provided for this guide. Other site and event photos are from Wikimedia Commons and are credited on the photo cards.
+The local `.svg` image files embed the following photographs. This keeps the project using SVG files while showing the original photos rather than vector illustrations.
 
 | Photo | Credit | License / source |
 | --- | --- | --- |
+| Fort Santiago gate | Provided for this guide | User-supplied image |
 | San Agustin Church | Patrick Roque | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Ph-mm-manila-intramuros-san_agustin_church_(2014).JPG) |
 | Casa Manila | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Casa_Manila,_Manila,_Filipinas,_2023-08-27,_DD_72.jpg) |
 | Baluarte de San Diego | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Commons file](https://commons.wikimedia.org/wiki/File:Baluarte_de_San_Diego,_Manila,_Filipinas,_2023-08-27,_DD_61.jpg) |
